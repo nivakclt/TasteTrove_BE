@@ -7,7 +7,7 @@ const userSchema=new mongoose.Schema({
     },
     username:{
         type:String,
-        required:true,
+        required:true
     },
     password:{
         type:String,
@@ -19,8 +19,11 @@ const userSchema=new mongoose.Schema({
     userType:{
         type:String,
         required:true,
-        default:"user"
+        default:'user'
     }
-});
+})
 
-module.exports=mongoose.model('users', userSchema);
+
+const users=mongoose.model('users',userSchema)
+
+module.exports=users
